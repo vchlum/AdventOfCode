@@ -1,0 +1,1 @@
+cat 1.input | sort | uniq -c | sort -nr | tail -n 3 | awk 'BEGIN{RES=1} {RES=RES*$2} END{print RES}'
